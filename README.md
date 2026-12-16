@@ -5,7 +5,7 @@
 A complete Lean 4 / Mathlib proof of a bound of F. R. K. Chung and R. L. Graham (1975) on the
 multicolour Ramsey number of the 4-cycle, from [Erdős problem #555](https://www.erdosproblems.com/555):
 $R_k(C_4) \le k^2 + k + 1$ for every $k \ge 2$. Chung and Graham state this bound as a
-corollary without proof. The first written proof is in an earlier paper of Chung (1974). The
+corollary without proof. The earliest written proof we know of is in an earlier paper of Chung (1974). The
 question of problem #555, the exact value of $R_k(C_{2n})$, is open.
 
 ## The theorem
@@ -53,7 +53,7 @@ $k^2 + k + 2$ for $t = 2$. Their Corollary 1 improves this by one for $C_4$. The
 follows by a refinement of the argument for Theorem 2 and gives no proof. Their Theorem 3 gives
 $R_k(C_4) > k^2 - k + 1$ when $k - 1$ is a prime power.
 
-The first written proof of the bound is Theorem 5 of F. R. K. Chung, *On triangular and cyclic
+The earliest written proof of the bound that we know of is Theorem 5 of F. R. K. Chung, *On triangular and cyclic
 Ramsey numbers with k colors* (1974). It is a counting argument whose equality case is ruled out
 by the friendship theorem. The Lean proof here follows the same idea.
 

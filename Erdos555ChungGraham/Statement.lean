@@ -33,8 +33,8 @@ Edge cases:
   states Corollary 1 after Theorem 2 (`r(K_{2,t}; k) ≤ (t-1)k² + k + 2`) as obtainable "by a
   refinement of this argument" and gives no proof.
 * F. R. K. Chung, *On triangular and cyclic Ramsey numbers with k colors*, in Graphs and
-  Combinatorics, Lecture Notes in Math. 406, Springer, 1974, Theorem 5: the first written proof of
-  the bound, by a counting argument whose equality case is ruled out by the friendship theorem.
+  Combinatorics, Lecture Notes in Math. 406, Springer, 1974, Theorem 5: the earliest written proof of
+  the bound that we know of, by a counting argument whose equality case is ruled out by the friendship theorem.
 -/
 
 namespace Erdos555ChungGraham
